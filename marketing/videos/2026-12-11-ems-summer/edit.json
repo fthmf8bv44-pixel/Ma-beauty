@@ -1,0 +1,31 @@
+{
+ "output": "MA-EMS-2-for-99.mp4",
+ "size": [1080, 1920], "fps": 30, "look": "natural",
+ "clips": [
+  {"src": "../../../brand/photos/owner/leggings-front.jpg", "duration": 2.6, "zoom": "in", "zoom_amount": 0.04},
+  {"src": "../../../footage/2026-12-11/v01.mp4", "start": 0.4, "end": 2.6, "mute": true},
+  {"src": "../../../footage/2026-12-11/v03.mp4", "start": 1.0, "end": 3.0, "mute": true},
+  {"src": "../../../brand/photos/owner/ems-thighs.jpg", "duration": 2.0, "zoom": "in"},
+  {"src": "../../../footage/2026-12-11/v04.mp4", "start": 2.0, "end": 4.0, "mute": true},
+  {"src": "../../../brand/photos/owner/ems-glutes.jpg", "duration": 2.0, "zoom": "out"},
+  {"src": "../../../footage/2026-12-11/v02.mp4", "start": 3.4, "end": 5.6, "mute": true},
+  {"src": "../../../footage/2026-12-11/v06.mp4", "start": 3.6, "end": 5.8, "mute": true},
+  {"src": "client-frame.jpg", "duration": 2.4, "zoom": "in", "zoom_amount": 0.03},
+  {"src": "../../../brand/photos/owner/leggings-back.jpg", "duration": 2.0, "zoom": "out"},
+  {"src": "../../../brand/photos/owner/leggings-hands.jpg", "duration": 2.2, "zoom": "in"},
+  {"src": "../../../brand/photos/owner/party-robes-forms.jpg", "duration": 2.0, "zoom": "in"},
+  {"src": "../../../footage/2026-12-11/v05.mp4", "start": 3.4, "end": 5.4, "mute": true},
+  {"src": "../../../brand/photos/owner/party-robes-cheers.jpg", "duration": 2.2, "zoom": "in"},
+  {"src": "../../../brand/photos/owner/party-champagne-pour.jpg", "duration": 1.6, "zoom": "in"},
+  {"src": "../../../brand/photos/owner/party-blueberry.jpg", "duration": 1.6, "zoom": "out"},
+  {"src": "end.png", "duration": 3.4, "zoom": "in", "zoom_amount": 0.02}
+ ],
+ "overlays": [
+  {"image": "t1.png", "start": 0.0, "end": 2.6, "fade_in": 0},
+  {"image": "t2.png", "start": 6.8, "end": 9.4},
+  {"image": "t3.png", "start": 9.6, "end": 12.2},
+  {"image": "t4.png", "start": 16.8, "end": 19.2},
+  {"image": "t5.png", "start": 21.2, "end": 23.4},
+  {"image": "t6.png", "start": 27.4, "end": 30.0}
+ ]
+}

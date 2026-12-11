@@ -101,6 +101,7 @@ website show the InShape EMS and 7D Ultramage HiFu devices, so never caption tho
 |---|---|
 | EMS (standard price) | $149 |
 | EMS Spring Carnival November special | $77 |
+| EMS summer special: 2 sessions (set by owner 11 Dec 2026) | $99.99 |
 
 ### Brows and lashes
 Eyebrows Wax & Shape $44 · Brow Wax & Tint $60 · Brow Lamination & Sculpt $90 · Eyebrow Tint $22 ·
@@ -130,6 +131,7 @@ Waxing (from $15) · Full Body Spray Tan · Massage
 - Calm, spotless, beautifully designed studio on Hawthorn Road
 
 ## Current offers
+- **EMS summer special (set by owner 11 Dec 2026):** 2 EMS sessions $99.99. Owner said "10 days left" on 11 Dec, so it ends about 21 Dec [CONFIRM exact end date, whether both sessions are for one person, and the Fresha link].
 - **Christmas HiFu (set by owner 21 Nov):** Full face + neck HiFu $299, 50% off $599, 1–10 December only.
   [CONFIRM the dates and that $599 is the normal package price. A 'was' price must be a real price.
   Owner to add this as a service on Fresha.]
