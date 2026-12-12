@@ -48,3 +48,44 @@ Results vary. A course of sessions gives the best results.
 
 ## After 48 hours
 Check views, shares, saves, profile visits and Fresha bookings for EMS. If views are under 500, repost the Reel to Story with a different opening text.
+
+## Captions, all versions (added 12 Dec)
+
+### Under the video (Instagram Reel + Facebook)
+```
+Summer is nearly here, and there's nothing better than training your muscles and seeing the results 💪
+
+Our InShape EMS works your glutes, thighs or arms while you lie back on the bed. 30 minutes, no gym.
+
+2 EMS sessions for $99.99 (normally $149 a session)
+Only 10 days left
+
+Book via the link in bio or DM me "EMS"
+📍 342 Hawthorn Road, Caulfield South
+Results vary. A course of sessions gives the best results.
+
+#bodysculpting #emstraining #caulfieldsouth #melbournebeauty #summerready
+```
+
+### Under the photo (Instagram feed post, cover image)
+```
+2 EMS sessions for $99.99 ☀️
+
+Summer is coming, and this is the easiest way to get your muscles working before it does. Glutes, thighs or arms, while you lie back and relax.
+
+Normally $149 a session. Only 10 days left.
+
+Book via the link in bio or DM me "EMS"
+📍 342 Hawthorn Road, Caulfield South
+Results vary.
+
+#bodysculpting #emstraining #caulfieldsouth #melbournebeauty #summerready
+```
+
+### TikTok
+```
+2 EMS sessions for $99.99, only 10 days left 💪 Caulfield South #bodysculpting #emstraining #melbourne
+```
+
+### Story (text on the Story + link sticker)
+`2 EMS sessions $99.99 · Only 10 days left` and a **Link** sticker to Fresha with the text `Book now`
